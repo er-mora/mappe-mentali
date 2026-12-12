@@ -1,0 +1,271 @@
+{
+  "version": 1,
+  "id": "map-mxkevnpj",
+  "title": "Benvenuto in Orbita",
+  "rootId": "root",
+  "nodes": {
+    "root": {
+      "id": "root",
+      "parentId": null,
+      "children": [
+        "inizia",
+        "layout",
+        "organizza",
+        "presenta",
+        "dati"
+      ],
+      "title": "Benvenuto in Orbita",
+      "markers": [],
+      "tags": [
+        "esempio"
+      ],
+      "note": "Questa è una mappa di esempio: esplorala, modificala o parti da zero. I dati restano in questo browser."
+    },
+    "inizia": {
+      "id": "inizia",
+      "parentId": "root",
+      "children": [
+        "crea",
+        "rinomina",
+        "sposta",
+        "annulla"
+      ],
+      "title": "Inizia da qui",
+      "markers": [
+        "💡"
+      ],
+      "tags": []
+    },
+    "crea": {
+      "id": "crea",
+      "parentId": "inizia",
+      "children": [],
+      "title": "Crea un ramo",
+      "markers": [],
+      "tags": [],
+      "note": "Premi Tab per aggiungere un figlio, Enter per un fratello."
+    },
+    "rinomina": {
+      "id": "rinomina",
+      "parentId": "inizia",
+      "children": [],
+      "title": "Rinomina una card",
+      "markers": [],
+      "tags": [],
+      "note": "Fai doppio clic sulla card oppure premi F2."
+    },
+    "sposta": {
+      "id": "sposta",
+      "parentId": "inizia",
+      "children": [],
+      "title": "Sposta le idee",
+      "markers": [],
+      "tags": [],
+      "note": "Trascina una card su un’altra per riorganizzare il ramo."
+    },
+    "annulla": {
+      "id": "annulla",
+      "parentId": "inizia",
+      "children": [],
+      "title": "Annulla una modifica",
+      "markers": [],
+      "tags": [],
+      "note": "Ctrl+Z torna indietro; Ctrl+Shift+Z ripete."
+    },
+    "layout": {
+      "id": "layout",
+      "parentId": "root",
+      "children": [
+        "cono",
+        "orbita",
+        "albero",
+        "cubo",
+        "piano"
+      ],
+      "title": "Esplora i layout",
+      "markers": [
+        "🎯"
+      ],
+      "tags": []
+    },
+    "cono": {
+      "id": "cono",
+      "parentId": "layout",
+      "children": [],
+      "title": "Cono",
+      "markers": [],
+      "tags": [],
+      "note": "I livelli scendono nello spazio come una piramide circolare."
+    },
+    "orbita": {
+      "id": "orbita",
+      "parentId": "layout",
+      "children": [],
+      "title": "Orbita",
+      "markers": [],
+      "tags": [],
+      "note": "Una mappa radiale con una leggera deriva verticale."
+    },
+    "albero": {
+      "id": "albero",
+      "parentId": "layout",
+      "children": [],
+      "title": "Albero",
+      "markers": [],
+      "tags": [],
+      "note": "La struttura classica, sfalsata in profondità."
+    },
+    "cubo": {
+      "id": "cubo",
+      "parentId": "layout",
+      "children": [],
+      "title": "Cubo",
+      "markers": [],
+      "tags": [],
+      "note": "Le aree principali occupano le sei facce di un cubo."
+    },
+    "piano": {
+      "id": "piano",
+      "parentId": "layout",
+      "children": [],
+      "title": "2D",
+      "markers": [],
+      "tags": [],
+      "note": "La lettura lineare, con rami a destra e a sinistra."
+    },
+    "organizza": {
+      "id": "organizza",
+      "parentId": "root",
+      "children": [
+        "note",
+        "tag",
+        "comprimi"
+      ],
+      "title": "Organizza",
+      "markers": [
+        "📌"
+      ],
+      "tags": []
+    },
+    "note": {
+      "id": "note",
+      "parentId": "organizza",
+      "children": [],
+      "title": "Note e marker",
+      "markers": [
+        "✅"
+      ],
+      "tags": [
+        "guida"
+      ],
+      "note": "Aggiungi dettagli e stato dal pannello Dettagli."
+    },
+    "tag": {
+      "id": "tag",
+      "parentId": "organizza",
+      "children": [],
+      "title": "Tag e filtri",
+      "markers": [],
+      "tags": [
+        "esempio"
+      ],
+      "note": "I tag collegano nodi lontani e filtrano la mappa."
+    },
+    "comprimi": {
+      "id": "comprimi",
+      "parentId": "organizza",
+      "children": [],
+      "title": "Comprimi e nascondi",
+      "markers": [],
+      "tags": [],
+      "note": "Riduci il rumore visivo quando la mappa cresce."
+    },
+    "presenta": {
+      "id": "presenta",
+      "parentId": "root",
+      "children": [
+        "animazione",
+        "presentazione"
+      ],
+      "title": "Presenta",
+      "markers": [
+        "🚀"
+      ],
+      "tags": []
+    },
+    "animazione": {
+      "id": "animazione",
+      "parentId": "presenta",
+      "children": [],
+      "title": "Animazione",
+      "markers": [],
+      "tags": [],
+      "note": "Crea una sequenza di elementi da mostrare uno alla volta."
+    },
+    "presentazione": {
+      "id": "presentazione",
+      "parentId": "presenta",
+      "children": [],
+      "title": "Presentazione",
+      "markers": [],
+      "tags": [],
+      "note": "Premi P per nascondere l’interfaccia e raccontare la mappa."
+    },
+    "dati": {
+      "id": "dati",
+      "parentId": "root",
+      "children": [
+        "salvataggio",
+        "backup",
+        "privacy"
+      ],
+      "title": "I tuoi dati",
+      "markers": [
+        "💾"
+      ],
+      "tags": []
+    },
+    "salvataggio": {
+      "id": "salvataggio",
+      "parentId": "dati",
+      "children": [],
+      "title": "Salvataggio locale",
+      "markers": [
+        "✅"
+      ],
+      "tags": [
+        "importante"
+      ],
+      "note": "La mappa viene salvata automaticamente nel browser."
+    },
+    "backup": {
+      "id": "backup",
+      "parentId": "dati",
+      "children": [],
+      "title": "Esporta un backup",
+      "markers": [],
+      "tags": [
+        "importante"
+      ],
+      "note": "File → Esporta JSON per conservare una copia."
+    },
+    "privacy": {
+      "id": "privacy",
+      "parentId": "dati",
+      "children": [],
+      "title": "Nessun account",
+      "markers": [],
+      "tags": [],
+      "note": "Orbita non invia i tuoi dati a un server."
+    }
+  },
+  "layout": "cone",
+  "themeId": "nebula",
+  "tagColors": {
+    "esempio": "#38bdf8",
+    "guida": "#34d399",
+    "importante": "#fbbf24"
+  },
+  "createdAt": 1797079742407,
+  "updatedAt": 1797079742407
+}

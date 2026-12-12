@@ -1,0 +1,14 @@
+node_modules
+dist
+.git
+.gitignore
+.github
+.shots
+docs
+README.md
+CHANGELOG.md
+*.md
+.env
+.env.*
+npm-debug.log*
+yarn-error.log*
